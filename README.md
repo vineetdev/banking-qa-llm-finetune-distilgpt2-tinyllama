@@ -23,7 +23,7 @@ Fine-tuning small language models on the **Bitext Retail Banking** chatbot datas
 
 ## Author
 
-**Vineet Srivastava** — [LinkedIn](https://www.linkedin.com/in/vineetkrsrivastava/)
+**Vineet Srivastava** — <a href="https://www.linkedin.com/in/vineetkrsrivastava/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
 
 ---
 
