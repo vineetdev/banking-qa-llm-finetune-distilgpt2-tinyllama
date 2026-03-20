@@ -21,6 +21,12 @@ Fine-tuning small language models on the **Bitext Retail Banking** chatbot datas
 
 ---
 
+## Author
+
+**Vineet Srivastava** — [LinkedIn](https://www.linkedin.com/in/vineetkrsrivastava/)
+
+---
+
 ## Key takeaways: which automated metrics matter here
 
 Bitext answers are **long, templated banking explanations**; many acceptable replies **paraphrase** the reference. Among **BLEU**, **ROUGE-1 / ROUGE-L**, and **cosine similarity** (sentence embeddings):
